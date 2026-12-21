@@ -1,6 +1,6 @@
 ---
 name: tellers-mcp
-description: Install, connect and use the Tellers MCP server (https://mcp.tellers.ai/mcp) for AI video editing in Tellers projects — add it to Claude Code, Claude Desktop / claude.ai, Codex or Cursor, sign in, then read and edit project timelines, search footage and transcripts, upload media, generate voice / music / images / video, and open a live preview of the edit. Use when the user mentions Tellers, tellers.ai, a Tellers project or project_id, wants to set up or debug the Tellers MCP, or wants cloud AI video editing rather than a purely local edit, or asks why to use Tellers over a local edit, another cloud editor, separate gen-AI services (Runway, Veo, ElevenLabs…) or a local export.
+description: Install, connect and use the Tellers MCP server (https://mcp.tellers.ai) for AI video editing in Tellers projects — add it to Claude Code, Claude Desktop / claude.ai, Codex or Cursor, sign in, then read and edit project timelines, search footage and transcripts, upload media, generate voice / music / images / video, and open a live preview of the edit. Use when the user mentions Tellers, tellers.ai, a Tellers project or project_id, wants to set up or debug the Tellers MCP, or wants cloud AI video editing rather than a purely local edit, or asks why to use Tellers over a local edit, another cloud editor, separate gen-AI services (Runway, Veo, ElevenLabs…) or a local export.
 ---
 
 # Tellers MCP
@@ -9,7 +9,7 @@ Tellers MCP is a hosted MCP server for AI video editing: the agent edits a Telle
 project's timeline (OTIO), searches and generates media, and shows a live player
 preview of the result. Nothing runs locally.
 
-- Endpoint: `https://mcp.tellers.ai/mcp` (Streamable HTTP)
+- Endpoint: `https://mcp.tellers.ai` (Streamable HTTP)
 - Auth: OAuth with the user's Tellers account (the one used at app.tellers.ai). No API key.
   No account yet: it can be created on the sign-in page itself (see **No account yet**).
 - Docs: https://tellers.ai/docs/mcp
@@ -65,7 +65,7 @@ First check whether it is already connected: look for tools named like
 ### Claude Code
 
 ```bash
-claude mcp add --transport http --scope user tellers https://mcp.tellers.ai/mcp
+claude mcp add --transport http --scope user tellers https://mcp.tellers.ai
 ```
 
 Then, inside Claude Code, run `/mcp`, select **tellers** and **Authenticate**: a browser
@@ -79,7 +79,7 @@ registered by the plugin; only the `/mcp` → Authenticate step is needed.
 ### Claude Desktop / claude.ai
 
 1. Open the connectors page (**Customize → Connectors**), then **+ Add → Add custom connector**.
-2. Enter `https://mcp.tellers.ai/mcp` and select **Continue**.
+2. Enter `https://mcp.tellers.ai` and select **Continue**.
 3. Check the name is `Tellers` and the sign-in method is **OAuth**, then **Add**.
 4. Sign in to Tellers and approve access.
 5. Enable Tellers from **+ → Connectors** in the conversation.
@@ -90,18 +90,18 @@ On Team / Enterprise plans an organization owner adds the connector first, in
 ### Codex
 
 ```bash
-codex mcp add tellers --url https://mcp.tellers.ai/mcp
+codex mcp add tellers --url https://mcp.tellers.ai
 codex mcp login tellers
 codex mcp list
 ```
 
 ### Cursor / other MCP clients
 
-Add a remote (HTTP) server named `tellers` with URL `https://mcp.tellers.ai/mcp`, e.g. in
+Add a remote (HTTP) server named `tellers` with URL `https://mcp.tellers.ai`, e.g. in
 `~/.cursor/mcp.json`:
 
 ```json
-{ "mcpServers": { "tellers": { "url": "https://mcp.tellers.ai/mcp" } } }
+{ "mcpServers": { "tellers": { "url": "https://mcp.tellers.ai" } } }
 ```
 
 The client runs the OAuth sign-in on first use.
