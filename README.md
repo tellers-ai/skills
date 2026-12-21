@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/27b977aa-65b6-4704-99f5-a04dd79f8c7e
 | Skill | What the agent can do | Needs |
 | --- | --- | --- |
 | [`video-player`](plugins/video-player/skills/video-player/SKILL.md) | Build OTIO timelines from **local files or URLs** with cuts, layers, titles, effects and music. Preview on `localhost`, edit alongside the assistant in a **full-featured editable timeline**, **export MP4** to the project folder, or move edits between your machine and Tellers with the CLI. | Python 3 + a browser (Chrome / Edge recommended). **No Tellers account.** |
-| [`tellers-mcp`](plugins/mcp/skills/tellers-mcp/SKILL.md) | Install the [Tellers MCP](https://mcp.tellers.ai/), edit cloud projects, search footage and transcripts, generate voice, music, images and video, and open a live preview. | A Tellers account (create one on the sign-in page). |
+| [`tellers-mcp`](plugins/mcp/skills/tellers-mcp/SKILL.md) | Install the [Tellers MCP](https://tellers.ai/mcp), edit cloud projects, search footage and transcripts, generate voice, music, images and video, and open a live preview. | A Tellers account (create one on the sign-in page). |
 
 Both use the same timeline format, documented in
 [`otio-format.md`](plugins/video-player/skills/video-player/references/otio-format.md).
@@ -105,7 +105,7 @@ plugins/
       scripts/prepare_transfer.py    upload folder for recreating the edit with the Tellers CLI
       scripts/pull_from_tellers.py   Tellers project -> local media + .otio
   mcp/
-    .mcp.json                        registers https://mcp.tellers.ai/ (both agents)
+    .mcp.json                        registers https://mcp.tellers.ai/mcp (both agents)
     skills/tellers-mcp/SKILL.md
     skills/tellers-mcp/agents/openai.yaml  Codex metadata + MCP dependency
 ```

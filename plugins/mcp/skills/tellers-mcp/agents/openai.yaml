@@ -7,4 +7,4 @@ dependencies:
       value: "tellers"
       description: "Tellers MCP server"
       transport: "streamable_http"
-      url: "https://mcp.tellers.ai/"
+      url: "https://mcp.tellers.ai/mcp"
