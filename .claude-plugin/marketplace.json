@@ -11,7 +11,7 @@
     {
       "name": "mcp",
       "source": "./plugins/mcp",
-      "description": "Connect the hosted Tellers MCP (https://mcp.tellers.ai/) and use it for AI video editing with live previews."
+      "description": "Connect the hosted Tellers MCP (https://mcp.tellers.ai/mcp) and use it for AI video editing with live previews."
     }
   ]
 }
