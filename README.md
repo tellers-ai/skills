@@ -105,7 +105,7 @@ plugins/
       scripts/prepare_transfer.py    upload folder for recreating the edit with the Tellers CLI
       scripts/pull_from_tellers.py   Tellers project -> local media + .otio
   mcp/
-    .mcp.json                        registers https://mcp.tellers.ai/mcp (both agents)
+    .mcp.json                        registers https://mcp.tellers.ai (both agents)
     skills/tellers-mcp/SKILL.md
     skills/tellers-mcp/agents/openai.yaml  Codex metadata + MCP dependency
 ```
